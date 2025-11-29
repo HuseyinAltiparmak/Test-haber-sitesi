@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spor - Hsyhaber.com</title>
+    <link rel="icon" href="görseller/pp.png" type="image/jpeg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        header .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            font-family: 'Playfair Display', serif;
+        }
+
+        header nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        header nav ul li {
+            margin-left: 20px;
+        }
+
+        header nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: color 0.3s;
+            font-size: 1rem;
+        }
+
+        header nav ul li a:hover {
+            color: #ffcc70;
+        }
+
+        .hero {
+            background: #2a5298;
+            color: white;
+            padding: 20px;
+            position: relative;
+        }
+
+        .news-ticker {
+            width: 100%;
+            overflow: hidden;
+            background: #fff;
+            color: #333;
+            border-radius: 5px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .news-ticker h2 {
+            background: #1e3c72;
+            color: white;
+            padding: 10px;
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+        }
+
+        .news-ticker-container {
+            display: flex;
+            width: 300%;
+            animation: scrollNews 20s linear infinite;
+        }
+
+        .news-item {
+            flex: 1;
+            padding: 15px;
+            text-align: center;
+            font-size: 1rem;
+        }
+
+        @keyframes scrollNews {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+
+        .news {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+            justify-content: center;
+        }
+
+        .news-card {
+            background: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            width: 300px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out;
+            position: relative;
+        }
+
+        .news-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .news-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .news-card h2 {
+            font-size: 1.4rem;
+            margin: 15px 10px 5px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .news-card p {
+            margin: 0 10px 10px;
+            font-size: 1rem;
+            color: #555;
+        }
+
+        .news-card a {
+            display: inline-block;
+            margin: 0 10px 15px;
+            color: #1e3c72;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        .news-card a:hover {
+            color: #e89a3f;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px 20px;
+            background: #2a5298;
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .news {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            header nav ul {
+                flex-direction: column;
+                margin-top: 20px;
+            }
+
+            header nav ul li {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+
+            .news-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">Hsynhaber</div>
+        <nav>
+            <ul>
+                <li><a href="Hsynhaber.html">Anasayfa</a></li>
+                <li><a href="siyaset.html">Siyaset</a></li>
+                <li><a href="ekonomi.html">Ekonomi</a></li>
+                <li><a href="spor.html">Spor</a></li> 
+                <li><a href="teknoloji.html">Teknoloji</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="news-ticker">
+                <h2>Son Dakika Spor Haberleri</h2>
+                <div class="news-ticker-container">
+                    <div class="news-item">Fenerbahçe'ye şampiyonluk yolunda kartal darbesi</div>
+                    <div class="news-item">M.City yenilmeye devam ediyor</div>
+                    <div class="news-item">Başakşehir 3 puanı 3 golle aldı</div>
+                    <div class="news-item">Galatasaray UEFA'da Malmö ile berabere</div>
+                    <div class="news-item">Fenerbahçe'ye şampiyonluk yolunda kartal darbesi</div>
+                    <div class="news-item">M.City yenilmeye devam ediyor</div>
+                    <div class="news-item">Başakşehir 3 puanı 3 golle aldı</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="news">
+            <div class="news-card">
+                <img src="görseller/BJK.webp" alt="Haber Resmi">
+                <h2>Fenerbahçe'ye şampiyonluk yolunda kartal darbesi</h2>
+                <p>Beşiktaş ile Fenerbahçe Süper Lig’in 15. haftasında Tüpraş Stadyumu’nda kozlarını paylaştı.Teknik Direktör Serdar...</p>
+                <a href="şampifener.html">Haberi Oku</a>
+            </div>
+            <div class="news-card">
+                <img src="görseller/sakat.jpg" alt="Haber Resmi">
+                <h2>Bunak Mourinho'nun açıklamaları güldürdü</h2>
+                <p> "Maç 10 kere oynansa, 8 kere biz kazanırdık. 1 kere Beşiktaş kazanır, 1 maç da berabere biterdi."
+                </p>
+                <a href="bunak.html">Haberi Oku</a>
+            </div>
+            <div class="news-card">
+                <img src="görseller/guardiola.jpg" alt="Haber Resmi">
+                <h2>M.City yenilmeye devam ediyor</h2>
+                <p>Guardiola:Hiç yenilmek istemeyen bir zahmet Galatasaray'ı tutsun...</p>
+                <a href="city.html">Haberi Oku</a>
+            </div>
+            <div class="news-card">
+                <img src="görseller/galata.jpg" alt="Haber Resmi">
+                <h2>Galatasaray UEFA'da Malmö ile berabere</h2>
+                <p>Malmö ile berabere kalan sarı kırmızılı takım avrupa liginde 12 puan ile...</p>
+                <a href="gala.html">Haberi Oku</a>
+            </div>
+            <div class="news-card">
+                <img src="görseller/denizli.webp" alt="Haber Resmi">
+                <h2>Denizlispor anahtarı valiye bıraktı</h2>
+                <p>Kongrede aday çıkmayan ve yönetimi istifa eden Denizlispor, valilik ve belediyeye teslim edilecek.</p>
+                <a href="denizli.html">Haberi Oku</a>
+            </div>
+            <div class="news-card">
+                <img src="görseller/kenan.webp" alt="Haber Resmi">
+                <h2>Kenan yıldızlaştı Juventus kazandı</h2>
+                <p>M.City ile oynanan maçta Juventus Kenan'ın asisti ile 3 puanı aldı.</p>
+                <a href="kennan.html">Haberi Oku</a>
+            </div>
+            <div class="news-card">
+                <img src="görseller/yunus.webp" alt="Haber Resmi">
+                <h2>Avrupa'da gol kralı Yunus</h2>
+                <p>Attığı beş golle UEFA Arupa ligi gol krallığına ortak</p>
+                <a href="yuunus.html">Haberi Oku</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Hsynhaber. Tüm hakları saklıdır haram ederim.</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haberler - Hsynhaber</title>
+    <link rel="icon" href="görseller/pp.png" type="image/jpeg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+        }
+
+        header .logo {
+            font-size: 1.8rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        header nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        header nav ul li {
+            margin-left: 20px;
+        }
+
+        header nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        header nav ul li a:hover {
+            color: #ffcc70;
+        }
+
+        .main-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .ad-panel {
+            width: 200px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            padding: 10px;
+            color: #555;
+            font-weight: bold;
+        }
+
+        .ad-panel img {
+            width: 100%;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        .news-details {
+            max-width: 800px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .news-details img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .news-details h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: #1e3c72;
+            margin-bottom: 10px;
+        }
+
+        .news-details p {
+            font-size: 1rem;
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .news-details .author {
+            font-style: italic;
+            color: #888;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px 20px;
+            background: #2a5298;
+            color: white;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Hsynhaber</div>
+        <nav>
+            <ul>
+                <li><a href="Hsynhaber.html">Anasayfa</a></li>
+                <li><a href="siyaset.html">Siyaset</a></li>
+                <li><a href="ekonomi.html">Ekonomi</a></li>
+                <li><a href="spor.html">Spor</a></li>
+                <li><a href="teknoloji.html">Teknoloji</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="main-container">
+        <div class="ad-panel">
+            <p>Reklam Alanı</p>
+            <img src="görseller/reklam.jpg" alt="Reklam 1">
+            <p>Reklam Reklam Reklam Reklam Reklam Reklam Reklam Reklam Reklam Reklam Reklam Reklam Reklam RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM</p>
+        </div>
+
+        <section class="news-details">
+            <img src="görseller/netenyahu.webp" alt="Netanyahu İran Hedefi">
+            <h1>Netanyahu sıradaki hedefin İran olduğunu açıkladı</h1>
+            <p>
+                Muhaliflerin haritayı değiştirmesinin ardından İsrail Başbakanı Benjamin Netanyahu, ülkesinin sıradaki hedefinin İran olduğunu açıkladı. Netanyahu, İsrail’in güvenliği için İran’ın bölgedeki etkisinin zayıflatılması gerektiğini vurguladı.
+            </p>
+            <p>
+                Golan Tepeleri'ndeki tampon bölgeden başlayarak İran’ın Suriye'deki askeri varlığını hedef alacaklarını belirten Netanyahu, bu adımların sadece İsrail’in değil, tüm bölgenin güvenliği için gerekli olduğunu ifade etti. Netanyahu'nun açıklamaları, bölgedeki gerilimi artıran bir diğer faktör olarak değerlendiriliyor.
+            </p>
+            <p class="author">Haber: Hsynhaber Orta Doğu Servisi</p>
+        </section>
+
+        <div class="ad-panel">
+            <p>Reklam Alanı</p>
+            <img src="görseller/reklam.jpg" alt="Reklam 2">
+            <p>Reklam Reklam Reklam Reklam Reklam Reklam Reklam Reklam Reklam Reklam Reklam Reklam Reklam RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM RekLAM</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Hsynhaber. Tüm hakları saklıdır haram ederim.</p>
+    </footer>
+</body>
+</html>
